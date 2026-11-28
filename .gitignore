@@ -1,0 +1,24 @@
+# Credenciales del firmware (se sube config.example.h)
+firmware/**/config.h
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Modelos entrenados (se regeneran al correr los notebooks)
+*.h5
+*.keras
+
+# Dataset de Kaggle: no se redistribuye, se descarga con kagglehub
+data/algeas.csv
+kaggle.json
+
+# Editor y sistema operativo
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
